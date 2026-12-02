@@ -42,7 +42,7 @@
     - Examples of using [Factories](https://pypi.org/project/factory-boy/) & [pytest](https://pypi.org/project/pytest/) fixtures in account app testing
     - [shell_plus](https://django-extensions.readthedocs.io/en/latest/shell_plus.html) via [django-extensions](https://pypi.python.org/pypi/django-extensions/) package
     - [Pre-commit](https://github.com/pre-commit/pre-commit)
-    - [Nox](https://pypi.org/project/nox/) testing sessions for latest Python 3.12, 3.13, 3.14
+    - [Nox](https://pypi.org/project/nox/) testing sessions for latest Python 3.12, 3.13, 3.14, 3.15
         - [Sphinx](https://pypi.org/project/Sphinx/) documentation generation (`nox -s docs`)
         - Generate [Coverage](https://pypi.org/project/coverage/) reports in `htmlcov` directory (`nox -s coverage`)
         - linting (`nox -s lint`)
@@ -87,7 +87,7 @@
     - To update the pre-commit hooks, run the following command:
         - `pre-commit autoupdate`
 - Documentation
-    - `nox -s docs-3.14`
+    - `nox -s docs-3.15`
     - Open browser to `docs/source/index.html`
 
 ---
@@ -97,11 +97,11 @@
 - `docker compose exec web python manage.py test`
 - `coverage run -m pytest`
 - Nox (includes sessions for coverage, docs, lint, pyright, audit, tests)
-    - testing supported for Python 3.12, 3.13, 3.14
+    - testing supported for Python 3.12, 3.13, 3.14, 3.15
     - e.g. `nox`, `nox -rs lint-3.13`, `nox -s tests`
         - `nox`
         - `nox -s coverage-3.12`
-        - `nox -s docs-3.13`
+        - `nox -s docs-3.15`
         - `nox -rs lint-3.14` (Use the 'r' flag to reuse existing session)
         - `nox -s audit` (will run tests against all Python versions)
         - `nox -s tests`

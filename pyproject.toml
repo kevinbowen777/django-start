@@ -1,10 +1,10 @@
 [project]
 name = "django-start"
-version = "0.3.13"
+version = "0.3.14"
 description = "Basic Django project template"
 requires-python = ">=3.12.0"
 dependencies = [
-    "Django (==6.1.3)",
+    "Django (==6.1.4)",
     "django-allauth (==65.23.0)",
     "environs[django] (==15.2.0)",
     "django-extensions (==4.1.0)",
@@ -39,6 +39,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Internet :: WWW/HTTP",
 ]
 
@@ -52,7 +53,7 @@ Documentation = "file:///docs/html/index.html"
 package-mode = false
 
 [tool.poetry.dependencies]
-python = ">=3.12.0, <3.15.0"
+python = ">=3.12.0, <3.16.0"
 
 [tool.poetry.group.dev.dependencies]
 django-debug-toolbar = ">=8.0, <9.0"
@@ -138,7 +139,7 @@ ignore = ["docs/html"]
 defineConstant = { DEBUG = true }
 stubPath = ""
 # The following may need to be modified when collaborating with others
-venv = "django-start-l9hOYV8r-py3.14"
+venv = "django-start-l9hOYV8r-py3.15"
 venvPath = "../../../venvs"
 # More portable venv config
 # venvPath = "."
@@ -160,11 +161,11 @@ reportUnnecessaryCast = "warning"
 reportUnnecessaryComparison = "error"
 reportUnnecessaryTypeIgnoreComment = "warning"
 
-pythonVersion = "3.14"
+pythonVersion = "3.15"
 pythonPlatform = "Linux"
 
 executionEnvironments = [
-  { root = ".", pythonVersion = "3.14", extraPaths = [ "accounts", "config", "pages" ] },
+  { root = ".", pythonVersion = "3.15", extraPaths = [ "accounts", "config", "pages" ] },
 ]
 
 [tool.pytest.ini_options]
@@ -190,8 +191,8 @@ unsafe-fixes = false
 line-length = 88
 indent-width = 4
 
-# Assume Python 3.14.x
-target-version = "py314"
+# Assume Python 3.15.x
+target-version = "py315"
 
 # Exclude a variety of commonly ignored directories.
 exclude = [

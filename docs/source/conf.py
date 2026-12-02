@@ -4,7 +4,7 @@
 project = "django-start"
 author = "Kevin Bowen"
 copyright = f"%Y, {author}"
-release = "0.3.13"
+release = "0.3.14"
 
 # -- General configuration --------------------------------------------
 extensions = [

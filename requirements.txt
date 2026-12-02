@@ -1,43 +1,43 @@
-asgiref==3.13.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+asgiref==3.13.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4 \
     --hash=sha256:f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d
-crispy-bootstrap4==2026.2 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+crispy-bootstrap4==2026.2 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:4b2b99dfe3e3cacb548702159462110901bd38792b650b770e50c62284ac2227 \
     --hash=sha256:66f8f14bf9c2c16ed94243236ed253a94e5a625afa1ee64022ce29db98c6cd85
-dj-database-url==3.1.2 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+dj-database-url==3.1.2 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:544e015fee3efa5127a1eb1cca465f4ace578265b3671fe61d0ed7dbafb5ec8a \
     --hash=sha256:63c20e4bbaa51690dfd4c8d189521f6bf6bc9da9fcdb23d95d2ee8ee87f9ec62
-dj-email-url==1.0.6 ; python_full_version >= "3.12.0" and python_full_version < "3.15.0" \
+dj-email-url==1.0.6 ; python_full_version >= "3.12.0" and python_full_version < "3.16.0" \
     --hash=sha256:55ffe3329e48f54f8a75aa36ece08f365e09d61f8a209773ef09a1d4760e699a \
     --hash=sha256:cbd08327fbb08b104eac160fb4703f375532e4c0243eb230f5b960daee7a96db
-django==6.1.3 ; python_version >= "3.12" and python_full_version < "3.15.0" \
-    --hash=sha256:a0530e3fdac55d34ccc5893c36f6c57d7a7083064f3d414537e51473648b3290 \
-    --hash=sha256:b5d2d9e35295065d13b1927b3f19a59bd119f737aa6299def14ccca1ae3c8c0d
-django-allauth==65.22.1 ; python_version >= "3.12" and python_full_version < "3.15.0" \
-    --hash=sha256:08f7a3ddbd5ff7f1000d685dee9c0678d0da2057e18bed473a6eb2de18bd04e4 \
-    --hash=sha256:b05e20b8f511066c97ed98491520a2ca0319ef16d7f27feed9f688cc6877a8ba
-django-cache-url==3.4.6 ; python_full_version >= "3.12.0" and python_full_version < "3.15.0" \
+django==6.1.4 ; python_version >= "3.12" and python_full_version < "3.16.0" \
+    --hash=sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef \
+    --hash=sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b
+django-allauth==65.23.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
+    --hash=sha256:5e8ca636ef95bd8dc50d715f1f803b79f8121381eb96d243926e0a407c39283c \
+    --hash=sha256:f6459e4497cda2ef2401bc8e88a7519f7fd496e008d2895c216ef3c350260670
+django-cache-url==3.4.6 ; python_full_version >= "3.12.0" and python_full_version < "3.16.0" \
     --hash=sha256:af524c2f47d753d3324a6a38a03ab8f6147b045c81cbb5ec2bfc8ecb9c95ed3c \
     --hash=sha256:d030bd0c379310377772d513e6861a7a9dcc1e683049f27a9976ba5de3b5d1b9
-django-countries==9.1.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+django-countries==9.1.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:18c9f6e1a8e32356656b1db5ee94121310cbc3b91dc78171052a9ef9d57d5318 \
     --hash=sha256:c1027417e1d1ebad5ac8fbc45a7578fc400c4fc895d6b865e001c16ba4be0939
-django-crispy-forms==2.7 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+django-crispy-forms==2.7 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:42a7ecb05ac3fd050d006dfe7aeceb7f318c30e5b5124ff619e2be252f36f096 \
     --hash=sha256:4c59bed60417375cba26cebb2c67ab350b655934670270b1c89dbcd7e60f1b4c
-django-extensions==4.1 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+django-extensions==4.1 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:0699a7af28f2523bf8db309a80278519362cd4b6e1fd0a8cd4bf063e1e023336 \
     --hash=sha256:7b70a4d28e9b840f44694e3f7feb54f55d495f8b3fa6c5c0e5e12bcb2aa3cdeb
-environs==15.2.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+environs==15.2.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:1bfc0d32b43692f28a6e294ad2b69903d43a214672ebcf3124a66d66b52b2418 \
     --hash=sha256:3e460fda6b3c29ebf9add476f55f4977018d00071cac1a62f4399e35b8d28c7a
-gunicorn==27.0.1 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+gunicorn==27.0.1 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:378b26b9a38adcf4592f28828233c1716acc55e833ea06bf48719782efaa0d10 \
     --hash=sha256:b1514965361c8b7e8107a80aa2a92636878df1ccfac6dd204a676426e04d9e3e
-marshmallow==4.4.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+marshmallow==4.4.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:03a882ff2eabb9a4e24b433c2949f359ef4d172a12fdc14cde10375fd55328b4 \
     --hash=sha256:9e6ffa8511012ca89732324c1c253efd7b4d35632dcbdf80aa793fe01804af3e
-pillow==13.0.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+pillow==13.0.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27 \
     --hash=sha256:04a63720f79e22fd54d897c233a68314c50ca0603360f54ce2bd5db8f0f43782 \
     --hash=sha256:05cd2cd39055d0b9650060e4513ef4a9a0aea870083950bd046a0d6490f93a22 \
@@ -121,10 +121,10 @@ pillow==13.0.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
     --hash=sha256:fc481f742ccda20e9ed760b8f978dff50f2a4e9bc253ac167fb0a05b0783ef52 \
     --hash=sha256:ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b \
     --hash=sha256:ffea6b2986a797c84b6d1d27d4f43e0b83c73fc16281a930891cd237cf0d08fe
-psycopg==3.3.9 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+psycopg==3.3.9 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:87c1d85c3e0e88e811d3c0b3808f947bd967c6faf34af6cd86fd021f77793d6c \
     --hash=sha256:d2d7d04a1ce6dab4f5b27316bea3b52585cafa2f2d631e5b09dd69823f5c26f6
-psycopg-binary==3.3.9 ; python_version >= "3.12" and python_full_version < "3.15.0" and implementation_name != "pypy" \
+psycopg-binary==3.3.9 ; python_version >= "3.12" and python_full_version < "3.16.0" and implementation_name != "pypy" \
     --hash=sha256:0793764fac48b5f0bf4d7154e38c60def4fa0cce16caa60b737f770bd29016ac \
     --hash=sha256:08689018e9169ca8e6769f5b3f2ce748442bda95b5f1ec260995a8ff63e6d6a4 \
     --hash=sha256:0953c1b94c73f97efce5b8fb1dad85cf5e4085b94902e439e27e6805ebc8be99 \
@@ -191,18 +191,18 @@ psycopg-binary==3.3.9 ; python_version >= "3.12" and python_full_version < "3.15
     --hash=sha256:f85821eba1f8c27e080eba955eb9dddaa638f61e363b4f3b2266bd9ec4ff73bd \
     --hash=sha256:fc256b0baa9786b732bf824dde7bf4bb16ab36642913c342d955c57b7b7e8c24 \
     --hash=sha256:fcdb76adaab57fdd5b789b13b20699bffaf17000a4bbc0527327581cfdd55e3d
-python-dotenv==1.2.4 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+python-dotenv==1.2.4 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc \
     --hash=sha256:f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0
-sqlparse==0.6.1 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+sqlparse==0.6.1 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f \
     --hash=sha256:ca722573f848ff2d30e40ea30f53a104b7dea7635ea9285891263eb2c58fb6e7
-typing-extensions==4.16.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+typing-extensions==4.16.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
     --hash=sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5
-tzdata==2026.6 ; python_version >= "3.12" and python_full_version < "3.15.0" and sys_platform == "win32" \
+tzdata==2026.6 ; python_version >= "3.12" and python_full_version < "3.16.0" and sys_platform == "win32" \
     --hash=sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec \
     --hash=sha256:85d2cd9c09f81f0bb29db27759fc83af4f1e620efb814f8c5bf8b4cc4feece6d
-whitenoise==6.12.0 ; python_version >= "3.12" and python_full_version < "3.15.0" \
+whitenoise==6.12.0 ; python_version >= "3.12" and python_full_version < "3.16.0" \
     --hash=sha256:f723ebb76a112e98816ff80fcea0a6c9b8ecde835f8ddda25df7a30a3c2db6ad \
     --hash=sha256:fc5e8c572e33ebf24795b47b6a7da8da3c00cff2349f5b04c02f28d0cc5a3cc2
