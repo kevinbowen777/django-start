@@ -5,11 +5,11 @@ description = "Basic Django project template"
 requires-python = ">=3.12.0"
 dependencies = [
     "Django (==6.1.4)",
-    "django-allauth (==65.23.0)",
-    "environs[django] (==15.2.0)",
+    "django-allauth (==65.23.1)",
+    "environs[django] (==15.3.0)",
     "django-extensions (==4.1.0)",
     "whitenoise (==6.12.0)",
-    "psycopg[binary] (==3.3.9)",
+    "psycopg[binary] (==3.3.10)",
     "Pillow (==13.0.0)",
     "gunicorn (==27.0.1)",
     "crispy-bootstrap4 (==2026.2)",
@@ -47,7 +47,7 @@ classifiers = [
 Homepage = "https://github.com/kevinbowen777/django-start.git"
 Changelog = "https://github.com/kevinbowen777/django-start/CHANGELOG.rst"
 Repository = "https://github.com/kevinbowen777/django-start.git"
-Documentation = "file:///docs/html/index.html"
+Documentation = "https://github.com/kevinbowen777/django-start/docs/html/index.rst"
 
 [tool.poetry]
 package-mode = false
@@ -56,7 +56,7 @@ package-mode = false
 python = ">=3.12.0, <3.16.0"
 
 [tool.poetry.group.dev.dependencies]
-django-debug-toolbar = ">=8.0, <9.0"
+django-debug-toolbar = "9.0"
 pre-commit = ">=4.0, <5.0"
 ruff = ">=0.8, <1.0"
 nox = "2026.10.20"
@@ -74,7 +74,7 @@ factory-boy = "3.3.3"
 werkzeug = ">=3.1, <4.0"
 pyopenssl = ">=26.0, <27.0"
 furo = "2025.12.19"
-django-types = ">=0.24.0, <0.25.0"
+django-types = "0.25.0"
 pip-audit = "2.10.1"
 towncrier = "26.9.0"
 myst-parser = "5.2.0"
