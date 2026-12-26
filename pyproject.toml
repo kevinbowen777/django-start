@@ -5,11 +5,11 @@ description = "Basic Django project template"
 requires-python = ">=3.12.0"
 dependencies = [
     "Django (==6.1.4)",
-    "django-allauth (==65.23.2)",
-    "environs[django] (==15.3.0)",
+    "django-allauth (==65.23.3)",
+    "environs[django] (==15.3.1)",
     "django-extensions (==4.1.0)",
     "whitenoise (==6.12.0)",
-    "psycopg[binary] (==3.3.10)",
+    "psycopg[binary] (==3.3.11)",
     "Pillow (==13.0.0)",
     "gunicorn (==27.0.1)",
     "crispy-bootstrap4 (==2026.2)",
@@ -65,7 +65,7 @@ django-types = "0.25.0"
 factory-boy = "3.3.3"
 furo = "2025.12.19"
 myst-parser = "5.2.1"
-nox = "2026.10.20"
+nox = "2026.12.24"
 pip-audit = "2.10.1"
 pre-commit = "4.7.0"
 pyopenssl = "26.5.1"
